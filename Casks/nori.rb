@@ -1,6 +1,6 @@
 cask "nori" do
-  version "0.8.0"
-  sha256 "c225d354069e2528dfd1a47116fa9d626b200e8df5b0da31a44afdc33cd9474c"
+  version "0.9.1"
+  sha256 "58bb29bca948ba524dec2846500f41f12f4c84be75d5354d61ebbe922f8ad175"
 
   url "https://github.com/mk-tdev/nori/releases/download/v#{version}/Nori-#{version}-apple-silicon.zip"
   name "Nori"
